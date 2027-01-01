@@ -1,1 +1,1 @@
-{"version":"1.84","url":"https://raw.githubusercontent.com/solutiont838-bot/music-player/main/OnlineMusicPlayerCenter_v1.84.lua","notes":"Long song titles now find the right song, including Bhojpuri and other language searches, and near-miss spellings match."}
+{"version":"1.85","url":"https://raw.githubusercontent.com/solutiont838-bot/music-player/main/OnlineMusicPlayerCenter_v1.85.lua","notes":"Adds a usage count in About, with a switch to turn it off, on top of the search fix."}
