@@ -1,1 +1,1 @@
-{"version":"1.4","url":"https://raw.githubusercontent.com/solutiont838-bot/music-player/main/OnlineMusicPlayerCenter_v1.4.lua","notes":"Exit now closes the app for good and it no longer reopens itself."}
+{"version":"1.5","url":"https://raw.githubusercontent.com/solutiont838-bot/music-player/main/OnlineMusicPlayerCenter_v1.5.lua","notes":"Update now installs the new version inside the app, without opening a browser."}
