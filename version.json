@@ -1,1 +1,1 @@
-{"version":"1.76","url":"https://raw.githubusercontent.com/solutiont838-bot/music-player/main/OnlineMusicPlayerCenter_v1.76.lua","notes":"Updates now install themselves and stay installed, so the app no longer goes back to the old version after a restart."}
+{"version":"1.77","url":"https://raw.githubusercontent.com/solutiont838-bot/music-player/main/OnlineMusicPlayerCenter_v1.77.lua","notes":"The app can no longer freeze after a failed exit, and About has a Send feedback button."}
