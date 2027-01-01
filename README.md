@@ -1,0 +1,1 @@
+Online High Quality Music Player Center is a music player app for Android, written by Aditya Poddar as a single Lua script for AndroLua+. To run it: save the .lua file to your phone, open it in AndroLua+, and press Run.
