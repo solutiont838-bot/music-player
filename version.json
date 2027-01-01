@@ -1,1 +1,1 @@
-{"version":"1.83","url":"https://raw.githubusercontent.com/solutiont838-bot/music-player/main/OnlineMusicPlayerCenter_v1.83.lua","notes":"More options is now short, with separate panels for Playback speed, Equalizer and Sleep timer, and the speed is spoken against normal."}
+{"version":"1.84","url":"https://raw.githubusercontent.com/solutiont838-bot/music-player/main/OnlineMusicPlayerCenter_v1.84.lua","notes":"Long song titles now find the right song, including Bhojpuri and other language searches, and near-miss spellings match."}
