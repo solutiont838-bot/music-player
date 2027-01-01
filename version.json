@@ -1,1 +1,1 @@
-{"version":"1.7","url":"https://raw.githubusercontent.com/solutiont838-bot/music-player/main/OnlineMusicPlayerCenter_v1.7.lua","notes":"The update check no longer reads a cached copy, so the new version shows up straight away."}
+{"version":"1.75","url":"https://raw.githubusercontent.com/solutiont838-bot/music-player/main/OnlineMusicPlayerCenter_v1.75.lua","notes":"Closing the app now returns you to whatever you were using before, instead of the phone home screen."}
